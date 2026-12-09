@@ -1,18 +1,19 @@
 {
-  "name": "pyftdi",
-  "version": "1.0.0",
-  "title": "مكتبة pyftdi للغة APL",
-  "description": "أجهزة FTDI. كلمات عربية للغة APL تلف حزمة pyftdi.",
-  "entry": "pyftdi_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyftdi"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyftdi"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyftdi"
+ "name": "pyftdi",
+ "version": "1.0.0",
+ "title": "مكتبة pyftdi للغة APL",
+ "description": "أجهزة FTDI. كلمات عربية للغة APL تلف حزمة pyftdi.",
+ "entry": "pyftdi_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyftdi"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyftdi"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyftdi",
+ "package": "pyftdi"
 }
