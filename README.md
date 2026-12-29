@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة pyftdi للغة APL
 
 أجهزة FTDI. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyftdi`.
